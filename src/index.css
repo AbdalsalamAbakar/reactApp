@@ -1,0 +1,14 @@
+/* 
+.dark {
+  background: #181824;
+  color: white;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+}
+.done {
+  text-decoration: line-through;
+  opacity: 0.5;
+} */
